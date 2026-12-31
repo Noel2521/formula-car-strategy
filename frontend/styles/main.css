@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap');
+:root { --red:#E10600; --loss:#FF4B44; --line:#24262C; --muted:#8B8F98; --bar:68px; }
+.stApp, .stApp p, .stApp label { font-family:'Titillium Web',Arial,sans-serif; }
+.stApp * { border-radius:0 !important; }
+footer, [data-testid="stToolbarActions"], [data-testid="stAppDeployButton"], [data-testid="stMainMenu"],
+[data-testid="stSidebarCollapseButton"], [data-testid="stFileUploader"] button svg,
+[data-testid="stFileUploaderDropzone"] svg { display:none; }
+
+/* navigation bar, full width */
+header[data-testid="stHeader"] { position:fixed; top:0; left:0; width:100vw; height:var(--bar);
+  background:var(--red); z-index:999990; padding-left:320px; }
+header[data-testid="stHeader"] * { color:#fff !important; font-weight:600; font-family:'Titillium Web',Arial,sans-serif; }
+.brand { position:fixed; top:0; left:24px; height:var(--bar); line-height:var(--bar); z-index:999999;
+  color:#fff; font-size:25px; font-weight:700; font-style:italic; white-space:nowrap; }
+
+/* sidebar sits under the bar */
+section[data-testid="stSidebar"] { top:var(--bar); height:calc(100vh - var(--bar)); background:#121317;
+  border-right:1px solid var(--line); }
+[data-testid="stSidebarHeader"] { display:none; }
+[data-testid="stSidebarUserContent"] { padding-top:24px; }
+.block-container { padding:calc(var(--bar) + 24px) 2rem 2rem; max-width:1600px; }
+
+.big { font-size:46px; font-weight:700; line-height:1.15; color:var(--loss); }
+.note { color:var(--muted); margin-bottom:18px; }
+.stats { display:flex; border-bottom:1px solid var(--line); margin-bottom:12px; }
+.stats div { padding:0 32px 10px 0; margin-right:32px; color:var(--muted); font-size:13px; }
+.stats b { display:block; color:#F2F2F2; font-size:24px; }
+.sec { border-bottom:1px solid var(--line); padding:10px 0; }
+.sec div { display:flex; justify-content:space-between; font-weight:600; }
+.sec em { font-style:normal; color:var(--loss); }
+.sec p { color:var(--muted); font-size:14px; margin:2px 0 0; }
+.strip { display:flex; justify-content:space-between; padding:5px 10px; margin-bottom:2px;
+  background:#1B1D22; border-left:6px solid #F2F2F2; font-size:14px; }
+.strip.lost { border-left-color:var(--red); }
